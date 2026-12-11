@@ -23,7 +23,7 @@ Paquete `com.sanabria.shadervulkan` (sabor `play`) · móvil y tableta · ficha 
 
 ## Antes de publicar (lo que Play pedirá)
 
-- **Política de privacidad (URL)**: obligatoria.
+- **Política de privacidad (URL)**: https://eduzyrtin.github.io/privacy/shadervulkan (repo público `Eduzyrtin/privacy`; se pone esta URL en Play Console).
 - **Seguridad de los datos**: sin permiso de internet; las imágenes de la pantalla se procesan en el dispositivo y no se
   guardan. Se puede declarar «no se recogen datos».
 - **Servicio de accesibilidad**: divulgación destacada dentro de la app con aceptación explícita y formulario de
